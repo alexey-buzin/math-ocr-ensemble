@@ -1,0 +1,24 @@
+math-ocr-ensemble
+Лицензия: GNU Affero General Public License v3.0 (файл LICENSE).
+Лицензии сторонних компонентов ниже (Apache 2.0, MIT, BSD) совместимы с AGPL-3.0.
+
+Репозиторий не содержит кода и весов сторонних моделей. Конвейер запускает их как отдельные
+программы (MinerU) или обращается к ним как к серверам (PaddleOCR-VL, dots.ocr). Пользователь
+устанавливает их сам, и каждая используется на условиях своей лицензии:
+
+  MinerU 4 (opendatalab)             -- MinerU Open Source License: Apache License 2.0
+                                        с дополнительными условиями (см. ниже)
+  MinerU2.5-Pro-2605-1.2B (веса)     -- Apache License 2.0
+  PaddleOCR-VL-1.6 (PaddlePaddle)    -- Apache License 2.0
+  dots.ocr (rednote-hilab), GGUF     -- MIT License
+  llama.cpp (ggml authors)           -- MIT License
+  pypdfium2                          -- Apache License 2.0 / BSD-3-Clause
+  Pillow                             -- MIT-CMU License
+
+Дополнительные условия MinerU касаются пользователя MinerU, а не этого кода:
+  - онлайн-сервис для третьих лиц, построенный на MinerU, должен явно указывать, что использует MinerU;
+  - при более чем 100 млн активных пользователей в месяц или выручке больше 20 млн долларов в месяц
+    нужна отдельная коммерческая лицензия MinerU.
+
+Запросы к моделям в readers.py ("Formula Recognition:", "Extract the text content from this image.")
+взяты из документации PaddleOCR-VL и dots.ocr.
